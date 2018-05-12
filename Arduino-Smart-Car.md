@@ -7,7 +7,7 @@ For this final project, the goal is to make a smart by using the Arduino Uno Boa
 
 **Purpose**
 
-To help finishing the group project, , I did obstacle avoiding car with the Ultrasonic sensor. The car will be drove by motor driver and run independently. Also, I choose to add Bluetooth module to Arduino car to control the direction on the Android smart phone by using Bluetooth controller APP.
+To help finishing the group project, , I did obstacle avoiding car with the Ultrasonic sensor. The car will be drove by motor driver and run independently. Also, I choose to add Bluetooth module to Arduino car to control the direction on the Android smart phone by using Bluetooth controller application.
 
 **Functions**
 * Driving the motors and running the car independently
@@ -38,17 +38,17 @@ For driving the Arduino smart car, first we need to set a car model to fit with 
 **Connection of Bluetooth Module**
 
 **Connection of L298n**
-*+12V – Positive of the battery.
-*GND – a)Negative of battery.   
+1. +12V – Positive of the battery.
+2. GND – a)Negative of battery.   
        b)GND of Arduino
-*Input terminal 1 – Pin 4
-*Input terminal 2 – Pin 5
-*Input terminal 3 – Pin 6
-*Input terminal 4 – Pin 7
-Output terminal 1 – Positive of A motor.
-Output terminal 2 – Negative of A motor.
-Output terminal 3 – Positive of B motor.
-Output terminal 4 – Negative of B motor.
+3. Input terminal 1 – Pin 4
+4. Input terminal 2 – Pin 5
+5. Input terminal 3 – Pin 6
+6. Input terminal 4 – Pin 7
+7. Output terminal 1 – Positive of A motor.
+8. Output terminal 2 – Negative of A motor.
+9. Output terminal 3 – Positive of B motor.
+10. Output terminal 4 – Negative of B motor.
 
 **How does it work**
 
