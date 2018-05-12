@@ -25,19 +25,25 @@ To help finishing the group project, , I did obstacle avoiding car with the Ultr
 7. HC-06 Bluetooth module
 8. Wires, black tape, Android smart phone
 
-**Design**
+**Design(details see wiring diagram)**
 
 For driving the Arduino smart car, first we need to set a car model to fit with the two DC motors. The motors need to be soldered with the wires than connect to the L298n motor driver. Set up the battery case with 4 1.5 Volts batteries on the car. Connect the battery, motor driver, bluetooth module and Arduino Uno board to the corresponding pin that set in the code of Arduino.  
 
-**Connection of Ultrasonic Sensor**
+**Connection**
+
+*Ultrasonic Sensor
 1. VCC – VCC terminal of Arduino.
 2. GND – GND terminal of Arduino.
 3. Trigpin – digital pin 9 on Arduino.
 4. Echo pin – digital pin 10 on Arduino.
 
-**Connection of Bluetooth Module**
+*Bluetooth Module HC-06
+1. VCC – VCC terminal of Arduino.
+2. GND – GND terminal of Arduino.
+3. TX - RX of Arduino
+4. RX - TX of Arduino
 
-**Connection of L298n**
+*L298n moter driver
 1. +12V – Positive of the battery.
 2. GND – a)Negative of battery.   
        b)GND of Arduino
