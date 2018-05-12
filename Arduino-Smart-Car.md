@@ -30,15 +30,30 @@ To help finishing the group project, , I did obstacle avoiding car with the Ultr
 For driving the Arduino smart car, first we need to set a car model to fit with the two DC motors. The motors need to be soldered with the wires than connect to the L298n motor driver. Set up the battery case with 4 1.5 Volts batteries on the car. Connect the battery, motor driver, bluetooth module and Arduino Uno board to the corresponding pin that set in the code of Arduino.  
 
 **Connection of Ultrasonic Sensor**
+1. VCC – VCC terminal of Arduino.
+2. GND – GND terminal of Arduino.
+3. Trigpin – digital pin 9 on Arduino.
+4. Echo pin – digital pin 10 on Arduino.
 
 **Connection of Bluetooth Module**
 
 **Connection of L298n**
+*+12V – Positive of the battery.
+*GND – a)Negative of battery.   
+       b)GND of Arduino
+*Input terminal 1 – Pin 4
+*Input terminal 2 – Pin 5
+*Input terminal 3 – Pin 6
+*Input terminal 4 – Pin 7
+Output terminal 1 – Positive of A motor.
+Output terminal 2 – Negative of A motor.
+Output terminal 3 – Positive of B motor.
+Output terminal 4 – Negative of B motor.
 
 **How does it work**
 
 Through the test, L298n motor driver can successfully drive 2 motors with batteries
-The bluetooth module could pair the Android Bluetooth controller APP
+The Bluetooth module could pair with the Android Bluetooth controller APP and drive with one wheel
 During the demo, the Arduino smart car could run, detect the obstacles and avoid obstacles successfully
 
 **Known Issues**
@@ -52,9 +67,11 @@ The Arduino smart car is a very potential project to build and achieve. Through 
 
 **Reference**
 
-Ultrasonic sensor
+*Ultrasonic sensor
 https://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/
-L298n motor driver
+
+*L298n motor driver
 https://tronixlabs.com.au/news/tutorial-l298n-dual-motor-controller-module-2a-and-arduino
-HC-06 Bluetooth module
+
+*HC-06 Bluetooth module
 https://mcuoneclipse.com/2013/06/19/using-the-hc-06-bluetooth-module/
